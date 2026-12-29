@@ -1,0 +1,334 @@
+/* ==UserStyle==
+@name           Nancy Abduallh — Cinematic Obsidian GitHub Profile
+@namespace      https://nancy-abduallh.github.io/
+@version        1.0.0
+@description    Restyles the entire github.com/nancy-abduallh page (background, header, sidebar, README frame, pinned cards, heatmap & timeline) into a cohesive Midnight-Obsidian · Cyan · Indigo showcase.
+@author         Nancy Abdullah Fathy
+@homepageURL    https://nancy-abduallh.github.io/
+@updateURL      https://nancy-abduallh.github.io/theme/github-obsidian-theme.user.css
+@license        MIT
+==/UserStyle== */
+
+@-moz-document regexp("^https://github\\.com/nancy-abduallh/?(\\?.*|#.*)?$") {
+  /* ------------------------------------------------------------------------
+     1. Override GitHub Primer variables (works in BOTH Light & Dark mode)
+     ------------------------------------------------------------------------ */
+  :root,
+  html,
+  body,
+  [data-color-mode],
+  [data-light-theme],
+  [data-dark-theme] {
+    color-scheme: dark !important;
+    --bgColor-default: #040710 !important;
+    --bgColor-muted: rgba(10, 16, 32, 0.78) !important;
+    --bgColor-inset: #060b18 !important;
+    --bgColor-emphasis: #1e293b !important;
+    --bgColor-accent-muted: rgba(34, 211, 238, 0.14) !important;
+
+    --fgColor-default: #f8fafc !important;
+    --fgColor-muted: #94a3b8 !important;
+    --fgColor-accent: #38bdf8 !important;
+    --fgColor-link: #38bdf8 !important;
+
+    --borderColor-default: rgba(148, 163, 184, 0.16) !important;
+    --borderColor-muted: rgba(148, 163, 184, 0.11) !important;
+    --borderColor-accent-emphasis: #22d3ee !important;
+
+    --button-default-bgColor-rest: rgba(15, 23, 42, 0.8) !important;
+    --button-default-bgColor-hover: rgba(30, 41, 59, 0.9) !important;
+    --button-default-fgColor-rest: #f8fafc !important;
+    --button-default-borderColor-rest: rgba(148, 163, 184, 0.24) !important;
+
+    /* Legacy Primer v1 aliases for older components */
+    --color-canvas-default: #040710 !important;
+    --color-canvas-subtle: rgba(10, 16, 32, 0.78) !important;
+    --color-canvas-inset: #060b18 !important;
+    --color-border-default: rgba(148, 163, 184, 0.16) !important;
+    --color-border-muted: rgba(148, 163, 184, 0.11) !important;
+    --color-fg-default: #f8fafc !important;
+    --color-fg-muted: #94a3b8 !important;
+    --color-accent-fg: #38bdf8 !important;
+  }
+
+  /* ------------------------------------------------------------------------
+     2. Cinematic Midnight-Obsidian atmospheric background
+     ------------------------------------------------------------------------ */
+  html,
+  body {
+    background-color: #040710 !important;
+    background-image:
+      radial-gradient(circle at 86% 6%, rgba(34, 211, 238, 0.20) 0%, transparent 40%),
+      radial-gradient(circle at 12% 28%, rgba(99, 102, 241, 0.18) 0%, transparent 42%),
+      radial-gradient(circle at 74% 82%, rgba(56, 189, 248, 0.12) 0%, transparent 44%),
+      radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px) !important;
+    background-size: auto, auto, auto, 28px 28px !important;
+    background-attachment: fixed !important;
+    color: #f8fafc !important;
+  }
+
+  .application-main,
+  .application-main main,
+  .container-xl,
+  .Layout,
+  .Layout-main,
+  .Layout-sidebar,
+  .UnderlineNav,
+  .position-sticky {
+    background: transparent !important;
+  }
+
+  /* ------------------------------------------------------------------------
+     3. Frosted Glass Header & Navigation Bar
+     ------------------------------------------------------------------------ */
+  .AppHeader,
+  header.Header-old,
+  .GlobalNav,
+  [role="banner"] {
+    background: rgba(5, 8, 17, 0.72) !important;
+    backdrop-filter: blur(18px) saturate(140%) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(140%) !important;
+    border-bottom: 1px solid rgba(34, 211, 238, 0.22) !important;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4) !important;
+  }
+
+  .AppHeader a,
+  .AppHeader button,
+  .AppHeader svg,
+  .UnderlineNav-item,
+  nav[aria-label="User profile"] a {
+    color: #e2e8f0 !important;
+  }
+
+  .UnderlineNav-item[aria-current="page"],
+  nav[aria-label="User profile"] a[aria-current="page"] {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    border-bottom-color: #22d3ee !important;
+  }
+
+  .UnderlineNav-item[aria-current="page"]::after {
+    background: linear-gradient(90deg, #22d3ee, #6366f1) !important;
+    height: 2.5px !important;
+    box-shadow: 0 0 12px rgba(34, 211, 238, 0.7) !important;
+  }
+
+  .Counter {
+    background: rgba(34, 211, 238, 0.14) !important;
+    color: #67e8f9 !important;
+    border: 1px solid rgba(34, 211, 238, 0.3) !important;
+  }
+
+  .AppHeader-search,
+  [data-target="qbsearch-input.inputButton"] {
+    background: rgba(15, 23, 42, 0.72) !important;
+    border-color: rgba(148, 163, 184, 0.22) !important;
+    color: #cbd5e1 !important;
+  }
+
+  /* ------------------------------------------------------------------------
+     4. Left Sidebar — Halo Avatar & Glass Profile Card
+     ------------------------------------------------------------------------ */
+  .Layout-sidebar .js-profile-editable-replace,
+  .Layout-sidebar .h-card {
+    background: linear-gradient(160deg, rgba(10, 17, 34, 0.84), rgba(6, 10, 22, 0.9)) !important;
+    border: 1px solid rgba(148, 163, 184, 0.16) !important;
+    border-radius: 20px !important;
+    padding: 20px !important;
+    backdrop-filter: blur(16px) !important;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08) !important;
+  }
+
+  .avatar-user {
+    border: 2.5px solid #22d3ee !important;
+    box-shadow:
+      0 0 0 5px rgba(34, 211, 238, 0.14),
+      0 0 36px rgba(99, 102, 241, 0.35) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+  }
+
+  .avatar-user:hover {
+    transform: scale(1.03) !important;
+    box-shadow:
+      0 0 0 6px rgba(34, 211, 238, 0.22),
+      0 0 48px rgba(34, 211, 238, 0.45) !important;
+  }
+
+  .vcard-fullname {
+    background: linear-gradient(90deg, #ffffff, #67e8f9) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    color: transparent !important;
+    font-weight: 700 !important;
+  }
+
+  .vcard-username {
+    color: #94a3b8 !important;
+  }
+
+  .Layout-sidebar .btn {
+    background: linear-gradient(135deg, rgba(8, 145, 178, 0.25), rgba(79, 70, 229, 0.28)) !important;
+    border: 1px solid rgba(34, 211, 238, 0.4) !important;
+    color: #f8fafc !important;
+    border-radius: 10px !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+  }
+
+  .Layout-sidebar .btn:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 8px 24px rgba(34, 211, 238, 0.25) !important;
+  }
+
+  .vcard-details .vcard-detail {
+    color: #cbd5e1 !important;
+  }
+
+  .user-status-circle-badge {
+    background: rgba(8, 14, 29, 0.92) !important;
+    border-color: rgba(34, 211, 238, 0.45) !important;
+  }
+
+  /* ------------------------------------------------------------------------
+     5. Remove the white README box so SVG cards float directly on Obsidian
+     ------------------------------------------------------------------------ */
+  .Layout-main .Box:has(article.markdown-body),
+  .profile-readme .Box {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .Layout-main .Box:has(article.markdown-body) > .Box-body,
+  .profile-readme .Box-body {
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  .Layout-main .Box:has(article.markdown-body) > div:first-child {
+    background: transparent !important;
+    border: none !important;
+    padding-left: 4px !important;
+    padding-right: 4px !important;
+    opacity: 0.55 !important;
+    transition: opacity 0.2s ease !important;
+  }
+
+  .Layout-main .Box:has(article.markdown-body) > div:first-child:hover {
+    opacity: 1 !important;
+  }
+
+  .markdown-body {
+    background: transparent !important;
+    color: #e2e8f0 !important;
+  }
+
+  /* ------------------------------------------------------------------------
+     6. Pinned Repositories — Frosted Glass Cards with Cyan Rim Glow
+     ------------------------------------------------------------------------ */
+  .pinned-item-list-item,
+  .pinned-item-list-item.Box {
+    background: linear-gradient(155deg, rgba(10, 17, 34, 0.86), rgba(6, 10, 22, 0.92)) !important;
+    border: 1px solid rgba(148, 163, 184, 0.16) !important;
+    border-top: 2px solid rgba(34, 211, 238, 0.45) !important;
+    border-radius: 14px !important;
+    backdrop-filter: blur(14px) !important;
+    transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease !important;
+  }
+
+  .pinned-item-list-item:hover {
+    transform: translateY(-3px) !important;
+    border-color: rgba(34, 211, 238, 0.55) !important;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 24px rgba(34, 211, 238, 0.14) !important;
+  }
+
+  .pinned-item-list-item .repo {
+    color: #38bdf8 !important;
+    font-weight: 600 !important;
+  }
+
+  .pinned-item-desc {
+    color: #94a3b8 !important;
+  }
+
+  /* ------------------------------------------------------------------------
+     7. Contribution Graph & Activity Timeline (Obsidian + Cyan Heatmap)
+     ------------------------------------------------------------------------ */
+  .js-yearly-contributions .border,
+  .js-yearly-contributions .graph-before-activity-overview {
+    background: linear-gradient(160deg, rgba(10, 17, 34, 0.86), rgba(6, 10, 22, 0.92)) !important;
+    border: 1px solid rgba(148, 163, 184, 0.16) !important;
+    border-radius: 16px !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35) !important;
+  }
+
+  /* Custom Midnight Cyan-to-Indigo Contribution Heatmap Levels */
+  .ContributionCalendar-day[data-level="0"] { fill: rgba(30, 41, 59, 0.55) !important; background-color: rgba(30, 41, 59, 0.55) !important; }
+  .ContributionCalendar-day[data-level="1"] { fill: #0e4a5f !important; background-color: #0e4a5f !important; }
+  .ContributionCalendar-day[data-level="2"] { fill: #0891b2 !important; background-color: #0891b2 !important; }
+  .ContributionCalendar-day[data-level="3"] { fill: #22d3ee !important; background-color: #22d3ee !important; }
+  .ContributionCalendar-day[data-level="4"] { fill: #818cf8 !important; background-color: #818cf8 !important; }
+
+  .ContributionCalendar-label {
+    color: #94a3b8 !important;
+    fill: #94a3b8 !important;
+  }
+
+  .TimelineItem::before {
+    background: linear-gradient(180deg, #22d3ee, #6366f1) !important;
+    width: 2px !important;
+    opacity: 0.55 !important;
+  }
+
+  .TimelineItem-badge {
+    background: #0a1122 !important;
+    border: 1px solid rgba(34, 211, 238, 0.45) !important;
+    color: #38bdf8 !important;
+  }
+
+  .profile-rollup-wrapper,
+  .js-profile-timeline-year-list a,
+  .ajax-pagination-btn {
+    background: rgba(10, 17, 34, 0.72) !important;
+    border-color: rgba(148, 163, 184, 0.16) !important;
+    color: #cbd5e1 !important;
+    border-radius: 10px !important;
+  }
+
+  .ajax-pagination-btn:hover {
+    border-color: #22d3ee !important;
+    color: #ffffff !important;
+  }
+
+  /* ------------------------------------------------------------------------
+     8. Footer & Repositories sub-tab polish
+     ------------------------------------------------------------------------ */
+  #user-repositories-list li {
+    background: rgba(10, 17, 34, 0.72) !important;
+    border: 1px solid rgba(148, 163, 184, 0.14) !important;
+    border-radius: 14px !important;
+    padding: 20px !important;
+    margin-bottom: 12px !important;
+    transition: border-color 0.2s ease, transform 0.2s ease !important;
+  }
+
+  #user-repositories-list li:hover {
+    border-color: rgba(34, 211, 238, 0.45) !important;
+    transform: translateY(-2px) !important;
+  }
+
+  footer.footer,
+  footer[role="contentinfo"] {
+    background: transparent !important;
+    border-top: 1px solid rgba(148, 163, 184, 0.12) !important;
+    color: #64748b !important;
+  }
+
+  /* Subtle custom scrollbar */
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: #040710; }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #0891b2, #4f46e5);
+    border-radius: 999px;
+    border: 2px solid #040710;
+  }
+}

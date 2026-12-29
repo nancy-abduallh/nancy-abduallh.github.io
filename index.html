@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nancy Abdullah Fathy — Full-Stack &amp; AI Engineer</title>
+  <meta name="description" content="Cinematic developer hub for Nancy Abdullah Fathy (@nancy-abduallh) — Full-Stack & AI Engineer specializing in TypeScript, Next.js, React, Laravel, 3D Web, and Applied Machine Learning." />
+  <meta property="og:title" content="Nancy Abdullah Fathy — Full-Stack & AI Engineer" />
+  <meta property="og:description" content="Production web platforms, 3D experiences, and applied ML pipelines. Live GitHub profile hub." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#050811" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="aurora aurora-cyan" aria-hidden="true"></div>
+  <div class="aurora aurora-indigo" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">NAF</span>
+        <span class="brand-text">nancy-abduallh</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#arsenal">Arsenal</a>
+        <a href="#activity">Activity</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="status-pill"><span class="pulse-dot"></span>Available</span>
+        <button class="menu-btn" id="menu-btn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#arsenal">Arsenal</a>
+      <a href="#activity">Activity</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/nancy-abduallh" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow-pill">
+          <span class="pulse-dot"></span>
+          <span>FULL-STACK &amp; AI ENGINEER · GIZA, EGYPT</span>
+        </div>
+
+        <h1 class="hero-title">
+          Nancy Abdullah
+          <span class="hero-last">Fathy</span>
+        </h1>
+
+        <div class="hero-role">
+          <span class="role-prefix">&gt;_</span>
+          <span id="typed-role">TypeScript &amp; Next.js Engineer</span><span class="caret" aria-hidden="true"></span>
+        </div>
+
+        <p class="hero-lead">
+          Architecting high-velocity web platforms, immersive 3D experiences,
+          and production machine learning pipelines — blending type-safe code
+          with cinematic user experience.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            Explore Work
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="https://github.com/nancy-abduallh" target="_blank" rel="noreferrer" class="btn btn-glass">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.38 6.84 9.74.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.38-3.37-1.38-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.7.12 2.5.35 1.9-1.32 2.74-1.05 2.74-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.17 10.17 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+            GitHub
+          </a>
+          <a href="https://nancy-abdullah-portfolio.vercel.app" target="_blank" rel="noreferrer" class="btn btn-glass">
+            Portfolio ↗
+          </a>
+          <a href="https://www.linkedin.com/in/nancy-abdullah" target="_blank" rel="noreferrer" class="btn btn-glass">
+            LinkedIn ↗
+          </a>
+        </div>
+
+        <div class="hero-strip">
+          <span>CS &amp; AI · Helwan University</span>
+          <span class="sep">·</span>
+          <span>Honors 3.68 GPA</span>
+          <span class="sep">·</span>
+          <span>Arabic · English · Deutsch</span>
+        </div>
+      </div>
+
+      <!-- Interactive 3D Orbital HUD -->
+      <div class="hero-visual" aria-hidden="false">
+        <div class="hud-card" id="hud-tilt">
+          <div class="hud-topbar">
+            <span class="hud-dots"><i></i><i></i><i></i></span>
+            <span class="hud-label">SYSTEM // PROFILE_2026</span>
+          </div>
+
+          <div class="orbit-stage">
+            <div class="ring ring-dashed"></div>
+            <div class="ring ring-outer"></div>
+            <div class="ring ring-tilt-1"><span class="orb-node cyan"></span></div>
+            <div class="ring ring-tilt-2"><span class="orb-node indigo"></span></div>
+            <div class="core-medallion">
+              <img src="https://avatars.githubusercontent.com/u/142435484?v=4" alt="Nancy Abdullah Fathy avatar" id="hero-avatar" />
+              <span class="core-ring"></span>
+            </div>
+          </div>
+
+          <div class="hud-metrics">
+            <div class="hud-metric">
+              <strong id="hud-repos">50+</strong>
+              <span>Public Repos</span>
+            </div>
+            <div class="hud-metric">
+              <strong>613+</strong>
+              <span>Commits · 1Y</span>
+            </div>
+            <div class="hud-metric">
+              <strong>3.68</strong>
+              <span>GPA · Honors</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- 01 ABOUT & EXPERIENCE -->
+    <section id="about" class="section container">
+      <div class="section-head reveal">
+        <div class="section-title-group">
+          <span class="sec-num">01</span>
+          <h2>About &amp; Experience</h2>
+        </div>
+        <span class="sec-meta">BACKGROUND // TIMELINE</span>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass-card about-main reveal">
+          <h3>Engineering smart, scalable software across web, mobile &amp; AI.</h3>
+          <p>
+            I'm a <strong>Full-Stack &amp; AI Engineer</strong> with 3+ years of experience shipping
+            fast, SEO-friendly production applications — from interactive <strong>Next.js / TypeScript</strong>
+            and <strong>Three.js</strong> front-ends to robust <strong>Laravel / Node.js</strong> back-ends,
+            localized Arabic/English commerce platforms, and applied Python ML pipelines.
+          </p>
+
+          <div class="edu-chip">
+            <span class="edu-tag">EDU</span>
+            <span>B.Sc. Computer Science &amp; AI · <strong>Helwan University</strong> (2022–2026) · <em>Excellent with Honors (3.68 / 4.0)</em></span>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi" data-accent="cyan">
+              <strong data-count="50" data-suffix="+" id="kpi-repos">50+</strong>
+              <span>Public Repos</span>
+            </div>
+            <div class="kpi" data-accent="emerald">
+              <strong data-count="613" data-suffix="">613</strong>
+              <span>Commits (1Y)</span>
+            </div>
+            <div class="kpi" data-accent="amber">
+              <strong>3.68</strong>
+              <span>GPA / 4.0</span>
+            </div>
+            <div class="kpi" data-accent="violet">
+              <strong data-count="3" data-suffix="+ YRS">3+ YRS</strong>
+              <span>Experience</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="glass-card timeline-card reveal">
+          <div class="card-eyebrow">EXPERIENCE TIMELINE</div>
+          <ol class="timeline">
+            <li data-color="cyan">
+              <time>AUG 2026 — PRESENT</time>
+              <h4>Full Stack Engineer</h4>
+              <p>Saud Al-Tijariya · Remote · Next.js, TypeScript, Laravel</p>
+            </li>
+            <li data-color="emerald">
+              <time>JUL 2026 — PRESENT</time>
+              <h4>Coding Instructor</h4>
+              <p>EYouth · Part-time · Programming Fundamentals</p>
+            </li>
+            <li data-color="violet">
+              <time>JUL 2026 — PRESENT</time>
+              <h4>Machine Learning Intern</h4>
+              <p>FlyRank AI · Remote · Model Development &amp; Eval</p>
+            </li>
+            <li data-color="sky">
+              <time>NOV 2025 — JUL 2026</time>
+              <h4>Generative AI Trainee</h4>
+              <p>DEPI &amp; ITI · LLMs, Fine-Tuning, Prompt Eng &amp; RAG</p>
+            </li>
+            <li data-color="amber">
+              <time>2024 — 2025</time>
+              <h4>Full Stack Developer &amp; Intern</h4>
+              <p>NTI · Bluezone Web · Laravel, MySQL, MyFatoorah, Docker</p>
+            </li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- 02 FEATURED PROJECTS -->
+    <section id="projects" class="section container">
+      <div class="section-head reveal">
+        <div class="section-title-group">
+          <span class="sec-num">02</span>
+          <h2>Featured Projects</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button class="filter-btn" data-filter="ai">AI / ML</button>
+          <button class="filter-btn" data-filter="3d">3D / Web</button>
+          <button class="filter-btn" data-filter="live">Live</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- 01 SA Tourism -->
+        <article class="glass-card proj-card reveal" data-tags="fullstack live" data-accent="cyan">
+          <div class="proj-top">
+            <span class="proj-idx">01 · FLAGSHIP</span>
+            <span class="badge-live"><i class="dot"></i>LIVE</span>
+          </div>
+          <div class="proj-head">
+            <div class="proj-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <h3>SA Tourism Platform</h3>
+              <span class="proj-metric">saudtourism.ksaplatforms.com</span>
+            </div>
+          </div>
+          <p>Luxury Saudi travel &amp; experiences platform spanning Next.js 16 web, Express/Prisma API, Capacitor wrapper, and companion Flutter mobile app.</p>
+          <div class="chip-row">
+            <span>Next.js 16</span><span>TypeScript</span><span>Express</span><span>Prisma</span><span>Flutter</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://saudtourism.ksaplatforms.com/" target="_blank" rel="noreferrer">Live Site ↗</a>
+            <a href="https://github.com/nancy-abduallh/saud_tourism_platform" target="_blank" rel="noreferrer">Web Repo ↗</a>
+            <a href="https://github.com/nancy-abduallh/saud_tourism_flutter" target="_blank" rel="noreferrer">Flutter ↗</a>
+          </div>
+        </article>
+
+        <!-- 02 Virtual Pharaohs Museum -->
+        <article class="glass-card proj-card reveal" data-tags="3d live" data-accent="amber">
+          <div class="proj-top">
+            <span class="proj-idx">02 · 3D WEB</span>
+            <span class="badge-live"><i class="dot"></i>LIVE</span>
+          </div>
+          <div class="proj-head">
+            <div class="proj-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polygon points="12,3 21,19 3,19"/><line x1="12" y1="3" x2="12" y2="19" stroke-opacity="0.6"/><ellipse cx="12" cy="14" rx="10" ry="3.2" stroke-opacity="0.5"/></svg>
+            </div>
+            <div>
+              <h3>Virtual Pharaohs Museum</h3>
+              <span class="proj-metric">pharaohs-project.vercel.app</span>
+            </div>
+          </div>
+          <p>Interactive 360° panoramic museum featuring six exhibition halls, Arabic artifact descriptions, audio narration, and sign-language interpretation video.</p>
+          <div class="chip-row">
+            <span>React</span><span>TypeScript</span><span>Three.js</span><span>Tailwind</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://pharaohs-project.vercel.app" target="_blank" rel="noreferrer">Explore 3D ↗</a>
+            <a href="https://github.com/nancy-abduallh/Pharaohs-project" target="_blank" rel="noreferrer">Source ↗</a>
+          </div>
+        </article>
+
+        <!-- 03 IEEE-CIS Fraud Detection -->
+        <article class="glass-card proj-card reveal" data-tags="ai" data-accent="emerald">
+          <div class="proj-top">
+            <span class="proj-idx">03 · AI / ML</span>
+            <span class="badge-live"><i class="dot"></i>0.9731 AUC</span>
+          </div>
+          <div class="proj-head">
+            <div class="proj-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 3.5v5.2c0 4.6-3.3 8.1-8 9.3-4.7-1.2-8-4.7-8-9.3V6.5z"/><polyline points="7.5,12.5 10.5,15.5 16.5,9.5"/></svg>
+            </div>
+            <div>
+              <h3>IEEE-CIS Fraud Detection</h3>
+              <span class="proj-metric">89.65% Recall · 31 Logged Experiments</span>
+            </div>
+          </div>
+          <p>End-to-end synthetic-data-augmented ML pipeline on 590,540 transactions comparing 5 tabular generators, tuned XGBoost, cost-sensitive thresholding, and SHAP.</p>
+          <div class="chip-row">
+            <span>Python</span><span>XGBoost</span><span>TVAE</span><span>LightGBM</span><span>SHAP</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/nancy-abduallh/DEPI_GP" target="_blank" rel="noreferrer">View Pipeline ↗</a>
+          </div>
+        </article>
+
+        <!-- 04 EduPlayAI -->
+        <article class="glass-card proj-card reveal" data-tags="fullstack ai" data-accent="rose">
+          <div class="proj-top">
+            <span class="proj-idx">04 · GEN AI</span>
+            <span class="badge-live"><i class="dot"></i>OPEN SOURCE</span>
+          </div>
+          <div class="proj-head">
+            <div class="proj-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="5" width="19" height="14" rx="4"/><polygon points="10,9 15.5,12 10,15" fill="currentColor" stroke="none"/></svg>
+            </div>
+            <div>
+              <h3>EduPlayAI</h3>
+              <span class="proj-metric">Gemini + YouTube Data API v3</span>
+            </div>
+          </div>
+          <p>AI-powered educational YouTube playlist discovery platform with real-time generation progress tracking, persistent dark/light theme, and responsive navigation.</p>
+          <div class="chip-row">
+            <span>Laravel 11</span><span>PHP 8.2+</span><span>Gemini API</span><span>YouTube API</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/nancy-abduallh/eduplay-ai" target="_blank" rel="noreferrer">View Code ↗</a>
+          </div>
+        </article>
+
+        <!-- 05 Eduvara Platform -->
+        <article class="glass-card proj-card reveal" data-tags="fullstack ai" data-accent="violet">
+          <div class="proj-top">
+            <span class="proj-idx">05 · FULL-STACK</span>
+            <span class="badge-live"><i class="dot"></i>MICROSERVICE</span>
+          </div>
+          <div class="proj-head">
+            <div class="proj-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6.5" cy="7" r="3"/><circle cx="17.5" cy="7" r="3"/><circle cx="12" cy="17.5" r="3"/><line x1="9.2" y1="7" x2="14.8" y2="7"/><line x1="7.8" y1="9.7" x2="10.7" y2="14.8"/><line x1="16.2" y1="9.7" x2="13.3" y2="14.8"/></svg>
+            </div>
+            <div>
+              <h3>Eduvara Platform</h3>
+              <span class="proj-metric">Slides · TTS Audio · NLP Summaries</span>
+            </div>
+          </div>
+          <p>Bilingual learning platform pairing a localized Laravel 10 backend (Sanctum, Spatie permissions, Cloudinary) with a FastAPI / PyTorch / Transformers AI service.</p>
+          <div class="chip-row">
+            <span>Laravel 10</span><span>FastAPI</span><span>PyTorch</span><span>Transformers</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/nancy-abduallh/eduvara-laravel" target="_blank" rel="noreferrer">Web Repo ↗</a>
+            <a href="https://github.com/nancy-abduallh/eduvara-ai-service" target="_blank" rel="noreferrer">AI Service ↗</a>
+          </div>
+        </article>
+
+        <!-- 06 DB Question Bank -->
+        <article class="glass-card proj-card reveal" data-tags="3d live" data-accent="sky">
+          <div class="proj-top">
+            <span class="proj-idx">06 · EDTECH</span>
+            <span class="badge-live"><i class="dot"></i>LIVE</span>
+          </div>
+          <div class="proj-head">
+            <div class="proj-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="6" rx="7.5" ry="2.8"/><path d="M4.5 6v12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V6M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg>
+            </div>
+            <div>
+              <h3>DB Question Bank</h3>
+              <span class="proj-metric">db-question-bank.vercel.app</span>
+            </div>
+          </div>
+          <p>Interactive database concepts revision and practice web app designed for quick exam mastery across SQL, normalization, and relational theory.</p>
+          <div class="chip-row">
+            <span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Vercel</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://db-question-bank.vercel.app" target="_blank" rel="noreferrer">Open App ↗</a>
+            <a href="https://github.com/nancy-abduallh/DB-Question-Bank" target="_blank" rel="noreferrer">Source ↗</a>
+          </div>
+        </article>
+
+        <!-- 07 Opinion Mining -->
+        <article class="glass-card proj-card reveal" data-tags="ai" data-accent="emerald">
+          <div class="proj-top">
+            <span class="proj-idx">07 · NLP</span>
+            <span class="badge-live"><i class="dot"></i>NOTEBOOK</span>
+          </div>
+          <div class="proj-head">
+            <div class="proj-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H9l-5 4V5z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="12.5" x2="13" y2="12.5"/></svg>
+            </div>
+            <div>
+              <h3>Opinion Mining &amp; Arabic NLP</h3>
+              <span class="proj-metric">Customer Reviews · Autocorrect · RNN</span>
+            </div>
+          </div>
+          <p>Applied NLP suite spanning customer review opinion mining, an Arabic autocorrection model, and RNN sentiment analysis experiments in Python.</p>
+          <div class="chip-row">
+            <span>Python</span><span>NLP</span><span>Arabic NLP</span><span>RNN</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/nancy-abduallh/Opinion-Mining-from-Customer-Reviews" target="_blank" rel="noreferrer">Mining ↗</a>
+            <a href="https://github.com/nancy-abduallh/Arabic_auto_correct_model" target="_blank" rel="noreferrer">Autocorrect ↗</a>
+            <a href="https://github.com/nancy-abduallh/Sentiment-Analysis-Using-RNN" target="_blank" rel="noreferrer">RNN ↗</a>
+          </div>
+        </article>
+
+        <!-- 08 Computer Vision -->
+        <article class="glass-card proj-card reveal" data-tags="ai" data-accent="cyan">
+          <div class="proj-top">
+            <span class="proj-idx">08 · VISION</span>
+            <span class="badge-live"><i class="dot"></i>ML</span>
+          </div>
+          <div class="proj-head">
+            <div class="proj-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3"/><circle cx="12" cy="12" r="3.5"/></svg>
+            </div>
+            <div>
+              <h3>Face Recognition Project</h3>
+              <span class="proj-metric">Computer Vision Pipeline</span>
+            </div>
+          </div>
+          <p>End-to-end face detection and recognition experimentation pipeline built in Jupyter Notebook with Python computer vision workflows.</p>
+          <div class="chip-row">
+            <span>Python</span><span>Computer Vision</span><span>Deep Learning</span>
+          </div>
+          <div class="proj-links">
+            <a href="https://github.com/nancy-abduallh/Face_Recognition_Project" target="_blank" rel="noreferrer">View Repo ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Production Client Strip -->
+      <div class="clients-wrap reveal">
+        <div class="clients-label"><span></span>LIVE PRODUCTION CLIENT PLATFORMS<span></span></div>
+        <div class="clients-row">
+          <a href="https://saud.ksaplatforms.com/" target="_blank" rel="noreferrer" class="client-chip" data-color="cyan"><i></i>Saud Trading Est. <span>↗</span></a>
+          <a href="https://baytak.ksaplatforms.com/" target="_blank" rel="noreferrer" class="client-chip" data-color="sky"><i></i>Baytak <span>↗</span></a>
+          <a href="https://nabelakwt.com/ar" target="_blank" rel="noreferrer" class="client-chip" data-color="violet"><i></i>Nabela E-Commerce <span>↗</span></a>
+          <a href="https://andmoree.com/ar" target="_blank" rel="noreferrer" class="client-chip" data-color="emerald"><i></i>AndMore <span>↗</span></a>
+          <a href="https://www.shantongulf.com/ar" target="_blank" rel="noreferrer" class="client-chip" data-color="amber"><i></i>Shantongulf <span>↗</span></a>
+        </div>
+      </div>
+
+      <!-- Live Latest Repos from GitHub API -->
+      <div class="live-repos-wrap reveal">
+        <div class="subhead">
+          <span>LATEST GITHUB ACTIVITY</span>
+          <a href="https://github.com/nancy-abduallh?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories ↗</a>
+        </div>
+        <div class="live-repos-grid" id="live-repos-grid">
+          <div class="repo-skeleton"></div>
+          <div class="repo-skeleton"></div>
+          <div class="repo-skeleton"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- 03 TECHNICAL ARSENAL -->
+    <section id="arsenal" class="section container">
+      <div class="section-head reveal">
+        <div class="section-title-group">
+          <span class="sec-num">03</span>
+          <h2>Technical Arsenal</h2>
+        </div>
+        <span class="sec-meta">36 TECHNOLOGIES // PRODUCTION STACK</span>
+      </div>
+
+      <div class="arsenal-grid">
+        <article class="glass-card stack-card reveal" data-accent="cyan">
+          <div class="stack-head"><span><i class="dot"></i>LANGUAGES &amp; CORE</span><em>09</em></div>
+          <div class="stack-pills">
+            <span>TypeScript</span><span>JavaScript</span><span>PHP</span><span>Python</span>
+            <span>Dart</span><span>C++</span><span>SQL</span><span>HTML5</span><span>CSS3</span>
+          </div>
+          <p class="stack-note">Strict typing · Algorithms · Web &amp; Systems</p>
+        </article>
+
+        <article class="glass-card stack-card reveal" data-accent="violet">
+          <div class="stack-head"><span><i class="dot"></i>FRONTEND, 3D &amp; MOBILE</span><em>08</em></div>
+          <div class="stack-pills">
+            <span>Next.js</span><span>React</span><span>Vue.js</span><span>Tailwind CSS</span>
+            <span>Three.js</span><span>Flutter</span><span>Capacitor</span><span>Framer Motion</span>
+          </div>
+          <p class="stack-note">Responsive UI · WebGL 3D · Bilingual RTL/LTR</p>
+        </article>
+
+        <article class="glass-card stack-card reveal" data-accent="emerald">
+          <div class="stack-head"><span><i class="dot"></i>BACKEND &amp; DATABASES</span><em>09</em></div>
+          <div class="stack-pills">
+            <span>Laravel</span><span>Node.js</span><span>Express</span><span>FastAPI</span>
+            <span>Prisma</span><span>MySQL</span><span>PostgreSQL</span><span>Redis</span><span>MongoDB</span>
+          </div>
+          <p class="stack-note">REST APIs · Auth · Caching · Query Tuning</p>
+        </article>
+
+        <article class="glass-card stack-card reveal" data-accent="amber">
+          <div class="stack-head"><span><i class="dot"></i>AI, ML &amp; INFRASTRUCTURE</span><em>10</em></div>
+          <div class="stack-pills">
+            <span>PyTorch</span><span>TensorFlow</span><span>XGBoost</span><span>SHAP</span>
+            <span>Hugging Face</span><span>Docker</span><span>Vercel</span><span>DigitalOcean</span>
+            <span>Git</span><span>Linux</span>
+          </div>
+          <p class="stack-note">LLMs · Fine-tuning · RAG · Containers · Cloud</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- 04 ACTIVITY & TELEMETRY -->
+    <section id="activity" class="section container">
+      <div class="section-head reveal">
+        <div class="section-title-group">
+          <span class="sec-num">04</span>
+          <h2>Activity &amp; Telemetry</h2>
+        </div>
+        <span class="sec-meta">LIVE METRICS // GITHUB</span>
+      </div>
+
+      <div class="telemetry-grid">
+        <div class="glass-card telemetry-card reveal">
+          <img
+            src="https://streak-stats.demolab.com/?user=nancy-abduallh&background=080D1A&border=1E293B&stroke=1E293B&ring=22D3EE&fire=818CF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&card_width=920&border_radius=14&disable_animations=true"
+            alt="GitHub Streak Stats"
+            loading="lazy"
+          />
+        </div>
+        <div class="glass-card telemetry-card reveal">
+          <img
+            src="https://github-readme-activity-graph.vercel.app/graph?username=nancy-abduallh&bg_color=080d1a&color=94a3b8&line=22d3ee&point=818cf8&area=true&area_color=22d3ee&title_color=f8fafc&hide_border=false&border_color=1e293b&radius=14&custom_title=Contribution%20Momentum"
+            alt="Contribution Momentum Graph"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true"><span></span></div>
+
+    <!-- 05 CONTACT / FOOTER CTA -->
+    <section id="contact" class="section container">
+      <div class="glass-card cta-banner reveal">
+        <div class="cta-content">
+          <span class="sec-meta accent">LET'S CONNECT // OPEN TO WORK</span>
+          <h2>Let's build something extraordinary.</h2>
+          <p>Available for full-time engineering roles, freelance platforms, and applied AI collaborations.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="mailto:nancyabdo857@gmail.com" class="btn btn-primary">Email Me →</a>
+          <button type="button" class="btn btn-glass" id="copy-email" data-email="nancyabdo857@gmail.com">
+            Copy Email
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Nancy Abdullah Fathy · Full-Stack &amp; AI Engineer</span>
+    <div class="footer-links">
+      <a href="https://github.com/nancy-abduallh" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/nancy-abdullah" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="https://nancy-abdullah-portfolio.vercel.app" target="_blank" rel="noreferrer">Portfolio</a>
+      <a href="mailto:nancyabdo857@gmail.com">Email</a>
+      <a href="./theme/github-obsidian-theme.user.css" target="_blank" rel="noreferrer">GitHub CSS Theme</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard</div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
