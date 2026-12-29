@@ -27,7 +27,7 @@
         p.y += p.vy;
         if (p.x < 0 || p.x > w) p.vx *= -1;
         if (p.y < 0 || p.y > h) p.vy *= -1;
-        ctx.fillStyle = 'rgba(148, 210, 255, 0.45)';
+        ctx.fillStyle = 'rgba(79, 70, 229, 0.28)';
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
         ctx.fill();
@@ -36,7 +36,7 @@
           const dx = p.x - q.x, dy = p.y - q.y;
           const dist = Math.hypot(dx, dy);
           if (dist < 130) {
-            ctx.strokeStyle = `rgba(34, 211, 238, ${(1 - dist / 130) * 0.14})`;
+            ctx.strokeStyle = `rgba(37, 99, 235, ${(1 - dist / 130) * 0.14})`;
             ctx.lineWidth = 0.8;
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
@@ -248,7 +248,7 @@
       }
       const go = document.createElement('span');
       go.style.marginLeft = 'auto';
-      go.style.color = '#22d3ee';
+      go.style.color = '#4f46e5';
       go.textContent = '↗';
       meta.appendChild(go);
       a.append(title, desc, meta);
